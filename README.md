@@ -20,7 +20,7 @@ This project recreates the basic layout and styling of Amazon’s landing page, 
 - Hero banner section
 - Product cards with images
 - Amazon-style footer
-- Mobile responsive design using media queries
+- Mobile responsive design
 - Clean and structured code
 
 ---
@@ -51,49 +51,86 @@ Amazon-Clone/
 ├── box5_image.jpg
 ├── box6_image.jpg
 ├── box7_image.jpg
-└── box8_image.jpg
+├── box8_image.jpg
+│
+└── Screenshots/
+    └── Amazon_Clone.png
+```
 
-Screenshots
-Homepage
+---
 
-Add your screenshot here.
-Screenshots/Amazon_Clone.png
+# Screenshots
 
-How to Run
-1. Clone the repository
-git clone https://github.com/RajTiwari0202/amazon-clone.git
+## Homepage
 
-2. Open the project folder
-3. Run index.html in your browser
+![Homepage](Screenshots/Amazon_Clone.png)
 
-Learning Outcomes
+---
+
+# Live Demo
+
+🔗 https://rajtiwari0202.github.io/Amazon-Clone/
+
+---
+
+# How to Run
+
+## 1. Clone the repository
+
+```bash
+git clone https://github.com/Rajtiwari0202/Amazon-Clone.git
+```
+
+## 2. Open the project folder
+
+```bash
+cd Amazon-Clone
+```
+
+## 3. Run the project
+
+Open `index.html` in your browser.
+
+---
+
+# Learning Outcomes
 
 Through this project I learned:
 
-Flexbox layouts
-Responsive web design
-Hover animations
-CSS positioning
-Hero sections
-Component styling
-Footer layouts
-UI structure and spacing
-Real-world frontend design principles
+- Flexbox layouts
+- Responsive web design
+- Hover effects and animations
+- CSS positioning
+- Hero sections
+- Component styling
+- Footer layouts
+- UI structure and spacing
+- Real-world frontend design principles
 
-Future Improvements
-Add JavaScript functionality
-Create responsive sidebar menu
-Add product sliders
-Add authentication pages
-Add cart functionality
-Make fully mobile optimized
-Convert into React project
+---
 
-Author
+# Future Improvements
 
-Raj Tiwari
+- Add JavaScript functionality
+- Create responsive sidebar menu
+- Add product sliders
+- Add authentication pages
+- Add cart functionality
+- Improve mobile responsiveness
+- Convert project into React
 
-License
+---
+
+# Author
+
+## Raj Tiwari
+
+- GitHub: https://github.com/Rajtiwari0202
+
+---
+
+# License
 
 This project is made for learning purposes only.
-Amazon branding/images belong to Amazon.
+
+Amazon branding and images belong to Amazon.
